@@ -15,7 +15,7 @@ const ProductCard:React.FC<ProductCardProps>=({product,onPress})=>{
             <Image source={{uri:product.image.uri}} style={styles.image}/>
             <View style={styles.textContainer}>
             <Text style={styles.name} numberOfLines={4}>{product.name}</Text>
-            <Text style={styles.price}>Starting Price:₹{product.price}</Text>
+            <Text style={{color:'black'}}>Starting Price:<Text style={styles.price}>₹{product.price}</Text></Text>
             </View>
         </View>
         </TouchableOpacity>
